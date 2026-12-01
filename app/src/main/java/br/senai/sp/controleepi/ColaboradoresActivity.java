@@ -140,8 +140,7 @@ public class ColaboradoresActivity extends AppCompatActivity {
 
     private boolean corresponde(Colaborador colaborador, String termo) {
         String matricula = colaborador.getMatricula() == null ? "" : colaborador.getMatricula().toLowerCase(Locale.ROOT);
-        String nome = colaborador.getNome() == null ? "" : colaborador.getNome().toLowerCase(Locale.ROOT);
-        return matricula.startsWith(termo) || nome.contains(termo);
+        return matricula.startsWith(termo);
     }
 
     private void abrirFicha(Colaborador colaborador) {

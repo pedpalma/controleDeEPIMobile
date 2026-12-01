@@ -5,7 +5,7 @@
     <string name="vazio_colaboradores_dica">Toque em + para ligar a conta de um colaborador ao cadastro dele.</string>
     <string name="vazio_busca_titulo">Nenhum colaborador encontrado</string>
     <string name="vazio_busca_dica">Confira a matrícula digitada.</string>
-    <string name="dica_busca_matricula">Buscar por matrícula ou nome</string>
+    <string name="dica_busca_matricula">Buscar por matrícula</string>
     <string name="btn_novo_colaborador">Novo colaborador</string>
     <string name="titulo_novo_colaborador">Novo colaborador</string>
     <string name="subtitulo_novo_colaborador">O colaborador precisa ter criado a conta no app. Informe o mesmo e-mail que ele usou.</string>
