@@ -186,6 +186,8 @@ cadastra o colaborador pelo app (tela **Colaboradores › Novo colaborador**) us
 
 ## Checklist CORE e núcleo comum
 
+Versão em Word: [`docs/checklist-core-controle-epi.docx`](docs/checklist-core-controle-epi.docx).
+
 | Requisito | Situação | Observação |
 |---|---|---|
 | NC1 – Login e cadastro, sessão mantida, sair no menu | Feito | |
